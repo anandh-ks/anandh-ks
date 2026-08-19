@@ -1,16 +1,21 @@
-## Hi there 👋
+[![MasterHead](https://trisya.com/myimg/child/soft_devlop.gif)](https://rishavchanda.io)
+# Hey! I'm Anandh KS
 
-<!--
-**ai-anandh/ai-anandh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer | Andhra Pradesh, India
 
-Here are some ideas to get you started:
+Technology has always been more than software for me. it's about understanding how intelligence, hardware, and digital systems come together to solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+As a Software Engineer, I work across the full technology stack, building scalable web applications, cloud-based platforms, intelligent automation, and connected IoT solutions. My work combines modern software engineering with emerging technologies, enabling me to build systems that are reliable, efficient, and ready for the future.
+My interests extend into Artificial Intelligence, where I explore Generative AI, Large Language Models (LLMs), AI Agents, Retrieval-Augmented Generation (RAG), prompt engineering, and intelligent workflows to create applications that are capable of reasoning, automating, and enhancing user experiences.
+
+Coming from a background that includes electronics, IoT, and embedded systems, I enjoy bridging the gap between software and hardware. Whether it's developing a cloud platform, integrating AI into applications, or connecting intelligent devices, I enjoy engineering complete solutions rather than isolated components.
+
+
+## Tech Stack
+
+[![My Skills](https://skillicons.dev/icons?i=ts,nextjs,react,postgres,tailwind,java,js,python,cpp,nodejs,mongodb,redis,aws,gcp,docker,prisma,generativeai)](https://skillicons.dev)
+
+---
+
+_Thanks for stopping by! Always learning, building, and shipping something new_
+

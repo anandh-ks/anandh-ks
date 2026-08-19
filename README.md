@@ -1,6 +1,14 @@
 [![MasterHead](https://trisya.com/myimg/child/soft_devlop.gif)](https://rishavchanda.io)
+<div align="center">
+
 # Hey! I'm Anandh KS
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ai-anandh) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anandh-ks-022841319/) [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nandhaanandh01@gmail.com)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ai-anandh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anandh-ks-022841319/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nandhaanandh01@gmail.com)
+
+</div>
+
 ### Software Developer | Andhra Pradesh, India
 
 Technology has always been more than software for me. it's about understanding how intelligence, hardware, and digital systems come together to solve real-world problems.

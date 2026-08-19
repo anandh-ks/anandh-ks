@@ -9,7 +9,7 @@
 
 </div>
 
-### Software Developer | Andhra Pradesh, India
+### Software Engineer | Andhra Pradesh, India
 
 Technology has always been more than software for me. it's about understanding how intelligence, hardware, and digital systems come together to solve real-world problems.
 

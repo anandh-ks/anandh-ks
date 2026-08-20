@@ -21,7 +21,7 @@ Coming from a background that includes electronics, IoT, and embedded systems, I
 
 ## Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=ts,nextjs,react,postgres,tailwind,java,js,python,cpp,nodejs,mongodb,redis,aws,gcp,docker,prisma,generativeai)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ts,nextjs,react,postgres,tailwind,java,js,python,cpp,nodejs,mongodb,redis,aws,gcp,docker)](https://skillicons.dev)
 
 ---
 

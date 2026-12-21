@@ -9,11 +9,12 @@
 
 </div>
 
-### Software Engineer | Andhra Pradesh, India
+### Research Associate in Medical Imaging | Andhra Pradesh, India
 
 Technology has always been more than software for me. it's about understanding how intelligence, hardware, and digital systems come together to solve real-world problems.
 
-As a Software Engineer, I work across the full technology stack, building scalable web applications, cloud-based platforms, intelligent automation, and connected IoT solutions. My work combines modern software engineering with emerging technologies, enabling me to build systems that are reliable, efficient, and ready for the future.
+I’m a Research Associate in medical imaging. I bring a software engineering background in full-stack development, cloud platforms, automation, and IoT to my research.
+
 My interests extend into Artificial Intelligence, where I explore Generative AI, Large Language Models (LLMs), AI Agents, Retrieval-Augmented Generation (RAG), prompt engineering, and intelligent workflows to create applications that are capable of reasoning, automating, and enhancing user experiences.
 
 Coming from a background that includes electronics, IoT, and embedded systems, I enjoy bridging the gap between software and hardware. Whether it's developing a cloud platform, integrating AI into applications, or connecting intelligent devices, I enjoy engineering complete solutions rather than isolated components.
@@ -23,7 +24,8 @@ Coming from a background that includes electronics, IoT, and embedded systems, I
 
 [![My Skills](https://skillicons.dev/icons?i=ts,nextjs,react,postgres,tailwind,java,js,python,cpp,nodejs,mongodb,redis,aws,gcp,docker)](https://skillicons.dev)
 
+**Medical imaging:** Medical image analysis, 3D visualization, and 3D Slicer.
+
 ---
 
 _Thanks for stopping by! Always learning, building, and shipping something new_
-
